@@ -6,7 +6,7 @@
 
 <table>
   <tr>
-    <td valign="top"><img src="./ascii-portrait.svg?v=2" width="370" alt="ASCII portrait of Chunnu Maurya" /></td>
+    <td valign="top"><img src="./ascii-portrait.svg?v=1" width="370" alt="ASCII portrait of Chunnu Maurya" /></td>
     <td valign="top"><img src="./info-card.svg?v=2" width="490" alt="neofetch style card: role, stack and live GitHub stats" /></td>
   </tr>
 </table>

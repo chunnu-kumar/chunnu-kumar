@@ -154,19 +154,19 @@ def portrait_svg():
     from PIL import Image
     W, H = 370, 420
     ramp = " .`:-=+*cs#%@"
-    cols, font, lh = 108, 5.28, 6.0
+    cols, font, lh = 92, 6.2, 7.0
     cw = font * 0.6
     img = Image.open(src).convert("L")
     rows = int(cols * cw / lh * img.height / img.width)
-    max_rows = int((H - 48) / lh)
+    max_rows = int((H - 52) / lh)
     if rows > max_rows:
         keep = int(img.height * max_rows / rows)
         img, rows = img.crop((0, 0, img.width, keep)), max_rows
     a = np.asarray(img.resize((cols, rows), Image.LANCZOS), dtype=np.float32) / 255
     nz = a[a > 0.04]
-    lo, hi = np.percentile(nz, [3, 99]) if nz.size else (0, 1)
+    lo, hi = np.percentile(nz, [5, 99]) if nz.size else (0, 1)
     span = max(float(hi - lo), 1e-4)
-    a = np.where(a > 0.04, np.clip((a - lo) / span, 0, 1) ** 0.82, 0)
+    a = np.where(a > 0.04, np.clip((a - lo) / span, 0, 1) ** 0.8, 0)
     grid_w = cols * cw
     x0 = (W - grid_w) / 2
     y0 = 32 + (H - 32 - rows * lh) / 2 + lh * 0.8
