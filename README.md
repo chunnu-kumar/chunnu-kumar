@@ -34,6 +34,6 @@
 
 <br><br>
 
-<a href="https://www.linkedin.com/in/chunnu-maurya">LinkedIn</a> · <a href="https://github.com/chunnu-kumar">GitHub</a>
+<a href="https://www.linkedin.com/in/chunnu-maurya"><img src="./assets/linkedin.svg?v=1" height="38" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;<a href="https://leetcode.com/u/chunnu-kumar/"><img src="./assets/leetcode.svg?v=1" height="38" alt="LeetCode" /></a>
 
 </div>

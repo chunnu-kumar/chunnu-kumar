@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="38" viewBox="0 0 128 38" role="img" aria-label="LinkedIn">
+  <title>LinkedIn</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c232d"/>
+      <stop offset="1" stop-color="#141920"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0a66c2" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#58d5e8" stop-opacity="0.55"/>
+    </linearGradient>
+    <clipPath id="pill">
+      <rect x="0.5" y="0.5" width="127" height="37" rx="10"/>
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="127" height="37" rx="10" fill="url(#bg)" stroke="#30363d"/>
+  <g clip-path="url(#pill)">
+    <rect x="0" y="0" width="128" height="1.5" fill="url(#accent)" opacity="0.7"/>
+  </g>
+  <g transform="translate(15, 9)">
+    <rect width="20" height="20" rx="4" fill="#0a66c2"/>
+    <circle cx="5.9" cy="6.1" r="1.45" fill="#ffffff"/>
+    <rect x="4.65" y="8.6" width="2.5" height="7.4" rx="0.3" fill="#ffffff"/>
+    <path d="M9.0 8.6h2.4v1.1c.5-.85 1.45-1.35 2.55-1.35 2.15 0 3.05 1.35 3.05 3.6V16h-2.5v-3.55c0-1.05-.35-1.8-1.4-1.8-1.0 0-1.6.7-1.6 1.85V16H9.0V8.6z" fill="#ffffff"/>
+  </g>
+  <text x="44" y="23.5" fill="#e6edf3" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="600" letter-spacing="0.2">LinkedIn</text>
+</svg>
