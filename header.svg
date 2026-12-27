@@ -38,16 +38,16 @@
 <g class="fade" style="animation-delay:1.7s"><rect x="40" y="126" width="0" height="2" fill="url(#nameGrad)" opacity="0.85"><animate attributeName="width" from="0" to="400" begin="1.8s" dur="0.9s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect></g>
 <g class="fade" style="animation-delay:1.4s"><text x="40" y="148" font-size="16" fill="#8b949e">&gt;</text></g>
 <g class="fade" style="animation-delay:1.6s"><clipPath id="r0"><rect x="60" y="132" width="0" height="22">
-<animate attributeName="width" values="0.0;432.0;432.0;0.0;0.0" keyTimes="0.0000;0.1237;0.1950;0.2325;1.0000" dur="20.0s" repeatCount="indefinite"/></rect></clipPath>
-<text x="60" y="148" font-size="16" fill="#c9d1d9" textLength="432.0" lengthAdjust="spacingAndGlyphs" clip-path="url(#r0)">B.Tech CSE Student @ KL University (1st Year)</text>
+<animate attributeName="width" values="0.0;326.4;326.4;0.0;0.0" keyTimes="0.0000;0.0935;0.1950;0.2325;1.0000" dur="20.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="60" y="148" font-size="16" fill="#c9d1d9" textLength="326.4" lengthAdjust="spacingAndGlyphs" clip-path="url(#r0)">B.Tech CSE Student @ KL University</text>
 <rect x="60" y="134" width="9" height="18" fill="#39d353" opacity="0">
-<animate attributeName="x" values="60.0;492.0;492.0;60.0;60.0" keyTimes="0.0000;0.1237;0.1950;0.2325;1.0000" dur="20.0s" repeatCount="indefinite"/>
+<animate attributeName="x" values="60.0;386.4;386.4;60.0;60.0" keyTimes="0.0000;0.0935;0.1950;0.2325;1.0000" dur="20.0s" repeatCount="indefinite"/>
 <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.0000;0.2325;0.2326;1" dur="20.0s" repeatCount="indefinite" calcMode="discrete"/>
 </rect><clipPath id="r1"><rect x="60" y="132" width="0" height="22">
-<animate attributeName="width" values="0.0;0.0;403.2;403.2;0.0;0.0" keyTimes="0.0000;0.2500;0.3655;0.4450;0.4825;1.0000" dur="20.0s" repeatCount="indefinite"/></rect></clipPath>
-<text x="60" y="148" font-size="16" fill="#c9d1d9" textLength="403.2" lengthAdjust="spacingAndGlyphs" clip-path="url(#r1)">Learning Frontend · Moving to Backend Next</text>
+<animate attributeName="width" values="0.0;0.0;470.4;470.4;0.0;0.0" keyTimes="0.0000;0.2500;0.3848;0.4450;0.4825;1.0000" dur="20.0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="60" y="148" font-size="16" fill="#c9d1d9" textLength="470.4" lengthAdjust="spacingAndGlyphs" clip-path="url(#r1)">Frontend Developer · Aspiring Full-Stack Engineer</text>
 <rect x="60" y="134" width="9" height="18" fill="#39d353" opacity="0">
-<animate attributeName="x" values="60.0;60.0;463.2;463.2;60.0;60.0" keyTimes="0.0000;0.2500;0.3655;0.4450;0.4825;1.0000" dur="20.0s" repeatCount="indefinite"/>
+<animate attributeName="x" values="60.0;60.0;530.4;530.4;60.0;60.0" keyTimes="0.0000;0.2500;0.3848;0.4450;0.4825;1.0000" dur="20.0s" repeatCount="indefinite"/>
 <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.2500;0.4825;0.4826;1" dur="20.0s" repeatCount="indefinite" calcMode="discrete"/>
 </rect><clipPath id="r2"><rect x="60" y="132" width="0" height="22">
 <animate attributeName="width" values="0.0;0.0;220.8;220.8;0.0;0.0" keyTimes="0.0000;0.5000;0.5633;0.6950;0.7325;1.0000" dur="20.0s" repeatCount="indefinite"/></rect></clipPath>

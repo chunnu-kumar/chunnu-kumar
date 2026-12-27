@@ -76,8 +76,8 @@ NAME = "Chunnu Maurya"
 PROMPT_USER = "chunnu"
 PROMPT_HOST = "github"
 ROLES = [
-    "B.Tech CSE Student @ KL University (1st Year)",
-    "Learning Frontend · Moving to Backend Next",
+    "B.Tech CSE Student @ KL University",
+    "Frontend Developer · Aspiring Full-Stack Engineer",
     "Open Source Contributor",
     "Building SpendPilot, NETRA & PulseLab v2",
 ]
@@ -222,7 +222,7 @@ def _uptime(created_iso):
 def _info_rows(prof, gh, st, langs):
     return [
         ("Role", "B.Tech CSE (1st Yr) @ KL University"),
-        ("Now", "Learning Frontend · Backend next"),
+        ("Now", "Frontend Engineering · Full-Stack Track"),
         ("OSS", "checkstyle · OpenGrok · Jenkins"),
         ("Uptime", f"{_uptime(prof['created_at'])} on GitHub"
          if prof.get("created_at") else "-"),
@@ -435,7 +435,7 @@ def globe_svg():
 TECH = {
     "languages": ["Java", "Python", "TypeScript", "JavaScript"],
     "frontend": ["HTML", "CSS", "Web UI", "Responsive"],
-    "next": ["React", "Node.js", "Backend", "REST APIs"],
+    "focus": ["React", "Node.js", "Backend", "REST APIs"],
     "oss": ["checkstyle", "OpenGrok", "Jenkins", "JHipster", "PMD"],
     "tools": ["Git", "GitHub", "Shell", "Dockerfile"],
 }

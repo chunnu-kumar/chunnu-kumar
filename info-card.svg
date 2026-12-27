@@ -27,7 +27,7 @@
 <line x1="24" y1="309" x2="466" y2="309" stroke="#ffffff" stroke-opacity="0.045"/>
 <line x1="24" y1="329" x2="466" y2="329" stroke="#ffffff" stroke-opacity="0.045"/>
 <g class="ln" style="animation-delay:0.68s"><text x="24" y="124" font-size="13"><tspan fill="#39d353" font-weight="700">Role</tspan><tspan x="116" fill="#c9d1d9">B.Tech CSE (1st Yr) @ KL University</tspan></text></g>
-<g class="ln" style="animation-delay:0.77s"><text x="24" y="144" font-size="13"><tspan fill="#58d5e8" font-weight="700">Now</tspan><tspan x="116" fill="#c9d1d9">Learning Frontend · Backend next</tspan></text></g>
+<g class="ln" style="animation-delay:0.77s"><text x="24" y="144" font-size="13"><tspan fill="#58d5e8" font-weight="700">Now</tspan><tspan x="116" fill="#c9d1d9">Frontend Engineering · Full-Stack Track</tspan></text></g>
 <g class="ln" style="animation-delay:0.86s"><text x="24" y="164" font-size="13"><tspan fill="#bc8cff" font-weight="700">OSS</tspan><tspan x="116" fill="#c9d1d9">checkstyle · OpenGrok · Jenkins</tspan></text></g>
 <g class="ln" style="animation-delay:0.95s"><text x="24" y="184" font-size="13"><tspan fill="#ffa657" font-weight="700">Uptime</tspan><tspan x="116" fill="#c9d1d9">2 mos on GitHub</tspan></text></g>
 <g class="ln" style="animation-delay:1.04s"><text x="24" y="204" font-size="13"><tspan fill="#ff7b9c" font-weight="700">Langs</tspan><tspan x="116" fill="#c9d1d9">Python · Java · JavaScript</tspan></text></g>
