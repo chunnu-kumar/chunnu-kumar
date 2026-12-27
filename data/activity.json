@@ -1,0 +1,33 @@
+{
+  "commits": 22,
+  "pull_requests": 18,
+  "issues": 0,
+  "reviews": 0,
+  "repos_mode": "prs",
+  "repos": [
+    [
+      "checkstyle",
+      5
+    ],
+    [
+      "OpenGrok",
+      4
+    ],
+    [
+      "JHipster",
+      2
+    ],
+    [
+      "Jenkins",
+      2
+    ],
+    [
+      "PMD",
+      1
+    ],
+    [
+      "OpenRefine",
+      1
+    ]
+  ]
+}
