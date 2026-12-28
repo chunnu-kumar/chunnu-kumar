@@ -1,6 +1,6 @@
 {
   "commits": 28,
-  "pull_requests": 18,
+  "pull_requests": 19,
   "issues": 0,
   "reviews": 0,
   "repos_mode": "prs",
@@ -15,7 +15,7 @@
     ],
     [
       "Jenkins",
-      2
+      3
     ],
     [
       "JHipster",

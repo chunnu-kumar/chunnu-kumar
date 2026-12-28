@@ -1,12 +1,7 @@
 {
   "username": "chunnu-kumar",
-  "fetched_at": "2026-12-27T18:10:12.303057+00:00",
+  "fetched_at": "2026-12-28T04:46:32.350247+00:00",
   "days": [
-    {
-      "date": "2025-12-28",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-29",
       "count": 0,
@@ -1660,7 +1655,7 @@
     {
       "date": "2026-11-24",
       "count": 2,
-      "level": 1
+      "level": 2
     },
     {
       "date": "2026-11-25",
@@ -1826,18 +1821,23 @@
       "date": "2026-12-27",
       "count": 14,
       "level": 4
+    },
+    {
+      "date": "2026-12-28",
+      "count": 1,
+      "level": 1
     }
   ],
   "stats": {
-    "total": 63,
-    "current_streak": 1,
+    "total": 64,
+    "current_streak": 2,
     "longest_streak": 3,
     "best_day": {
       "date": "2026-12-27",
       "count": 14
     },
-    "active_days": 13,
-    "busiest_weekday": "Sunday",
+    "active_days": 14,
+    "busiest_weekday": "Monday",
     "monthly": {
       "2025-12": 0,
       "2026-01": 0,
@@ -1851,11 +1851,11 @@
       "2026-09": 0,
       "2026-10": 1,
       "2026-11": 3,
-      "2026-12": 59
+      "2026-12": 60
     },
     "range": [
-      "2025-12-28",
-      "2026-12-27"
+      "2025-12-29",
+      "2026-12-28"
     ]
   }
 }
